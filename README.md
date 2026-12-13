@@ -9,7 +9,7 @@
 - `evergreen`: 流行に左右されにくい長期参照用の定番
 - 同じRepoは重複登録せず、重要な変更がある場合のみ説明を更新
 
-最終更新日: 2026-10-17
+最終更新日: 2026-12-14
 
 ## Trending / Watch
 
@@ -132,6 +132,11 @@
 | **madebymustafa/design-taste** | Coding Agent / Design Skills | AI生成UIの画一的な見た目を避けるため、デザイン方向・タイポグラフィ・色・Motionなどを24個のSkillとしてAgentへ追加する | 単なるComponent集ではなく「tasteを命令として配布する」設計。Claude Code・Codex・Cursor・OpenCode等へ直接導入できる | https://github.com/madebymustafa/design-taste |
 | **DavidHDev/canvas-ui** | Frontend / Creative UI・GPU | 実際のDOM上に液体・ガラス・Shader・3DなどのGPUエフェクトを重ねつつ、下のUIをそのまま操作可能にする | HTML-in-CanvasとWebGL/WebGPUを組み合わせ、React・Vue・Svelte・Solid・Preact・Vanillaへ同じ表現を展開する独自性が高い | https://github.com/DavidHDev/canvas-ui |
 | **paper-design/shaders** | Frontend / Shader・Visual Effects | 軽量なCanvas ShaderをReactやVanilla JSから利用し、背景・テクスチャ・マスク表現をアニメーション付きで作る | Paper上で視覚調整したShaderを軽量コードとして書き出せる。ゼロ依存・Apache-2.0でWeb制作へ組み込みやすい | https://github.com/paper-design/shaders |
+| **langbot-app/LangBot** | AI Agent / Chat Integration | Slack・Discord・LINE等へAIボットを導入し、知識検索や業務を自動化する | 複数チャット基盤とDify・n8n等を接続し、セルフホスト可能 | https://github.com/langbot-app/LangBot |
+| **weave-os/router** | AI / Model Routing | APIリクエストごとに利用モデルを選択するプロキシ | HMM分類ポリシーでモデルを選択し、ストリーミング・ツール呼び出し・画像入力に対応 | https://github.com/weave-os/router |
+| **RinDig/icm-architect** | Coding Agent / Skills | 業務プロセスを階層フォルダとMarkdownで構成するAgent Skill | 実行順序・状態・コンテキスト範囲をファイル構造で表現し、専用オーケストレーションコードを減らす | https://github.com/RinDig/icm-architect |
+| **thesysdev/openui** | AI / Generative UI | LLMの出力を動的なフォームやグラフなどのUIとして逐次描画する | 専用のコンパクトな言語と複数フレームワーク向けレンダラーを提供 | https://github.com/thesysdev/openui |
+| **HKUDS/Game-Anything** | AI / Game Generation | 学習内容をインタラクティブなゲームへ変換する | 知識をゲームルールに組み込み、プレイとフィードバックを通じた学習を実現する設計 | https://github.com/HKUDS/Game-Anything |
 
 ## Evergreen
 
