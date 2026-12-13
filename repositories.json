@@ -954,9 +954,44 @@
       "capability": "React・Next.jsサイトへCursor追従、Trail、Hover変形などのマウスカーソル演出を追加する",
       "highlight": "用途は狭いが、インタラクティブなCursor表現をすぐ導入できる専用Component集として参照価値がある",
       "url": "https://github.com/ui-layouts/cursify"
+    },
+    "langbot-app/LangBot": {
+      "track": "watch",
+      "category": "AI Agent / Chat Integration",
+      "capability": "Slack・Discord・LINE等へAIボットを導入し、知識検索や業務を自動化する",
+      "highlight": "複数チャット基盤とDify・n8n等を接続し、セルフホスト可能",
+      "url": "https://github.com/langbot-app/LangBot"
+    },
+    "weave-os/router": {
+      "track": "watch",
+      "category": "AI / Model Routing",
+      "capability": "APIリクエストごとに利用モデルを選択するプロキシ",
+      "highlight": "HMM分類ポリシーでモデルを選択し、ストリーミング・ツール呼び出し・画像入力に対応",
+      "url": "https://github.com/weave-os/router"
+    },
+    "RinDig/icm-architect": {
+      "track": "watch",
+      "category": "Coding Agent / Skills",
+      "capability": "業務プロセスを階層フォルダとMarkdownで構成するAgent Skill",
+      "highlight": "実行順序・状態・コンテキスト範囲をファイル構造で表現し、専用オーケストレーションコードを減らす",
+      "url": "https://github.com/RinDig/icm-architect"
+    },
+    "thesysdev/openui": {
+      "track": "watch",
+      "category": "AI / Generative UI",
+      "capability": "LLMの出力を動的なフォームやグラフなどのUIとして逐次描画する",
+      "highlight": "専用のコンパクトな言語と複数フレームワーク向けレンダラーを提供",
+      "url": "https://github.com/thesysdev/openui"
+    },
+    "HKUDS/Game-Anything": {
+      "track": "watch",
+      "category": "AI / Game Generation",
+      "capability": "学習内容をインタラクティブなゲームへ変換する",
+      "highlight": "知識をゲームルールに組み込み、プレイとフィードバックを通じた学習を実現する設計",
+      "url": "https://github.com/HKUDS/Game-Anything"
     }
   },
-  "updated_at": "2026-10-17",
+  "updated_at": "2026-12-14",
   "tracks": {
     "watch": "最近の注目度・開発活発度・新規性を追跡するリポジトリ",
     "evergreen": "流行に左右されにくく長期的に参照価値が高い定番リポジトリ"
