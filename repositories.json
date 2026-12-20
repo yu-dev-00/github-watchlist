@@ -989,9 +989,58 @@
       "capability": "学習内容をインタラクティブなゲームへ変換する",
       "highlight": "知識をゲームルールに組み込み、プレイとフィードバックを通じた学習を実現する設計",
       "url": "https://github.com/HKUDS/Game-Anything"
+    },
+    "google/GNM": {
+      "track": "watch",
+      "category": "Vision / 3D Human Model",
+      "capability": "人体頭部の形状・表情・姿勢をパラメトリックに生成し単眼画像から推定する",
+      "highlight": "12月17日にGNM Prediction公開。合成データや顔形状推定に活用できる",
+      "url": "https://github.com/google/GNM"
+    },
+    "Leonxlnx/cinetic": {
+      "track": "watch",
+      "category": "Coding Agent / Motion Design",
+      "capability": "製品紹介や解説動画をCoding Agentで制作する",
+      "highlight": "v3 Studioは脚本・アニメーション・編集・書き出し確認を支援し編集可能なコードを残す",
+      "url": "https://github.com/Leonxlnx/cinetic"
+    },
+    "HiveForensics-AI/knolo-core": {
+      "track": "watch",
+      "category": "Agent / Knowledge / MCP",
+      "capability": "知識を可搬ファイルにまとめAgent間で共有する",
+      "highlight": "ダイジェスト固定と検索証跡による整合性検証。回答の真偽保証とは区別する",
+      "url": "https://github.com/HiveForensics-AI/knolo-core"
+    },
+    "fastrepl/anarlog": {
+      "track": "watch",
+      "category": "Local AI / Meeting Notes",
+      "capability": "会議音声を文字起こししてローカルに議事録を保存する",
+      "highlight": "会議参加Bot不要で端末音声を利用。SQLite保存、Windows/Linuxはベータ",
+      "url": "https://github.com/fastrepl/anarlog"
+    },
+    "NVIDIA/physicsnemo": {
+      "track": "watch",
+      "category": "Physics AI / Scientific ML",
+      "capability": "物理現象を学習するモデルをPyTorchで構築・訓練する",
+      "highlight": "再利用可能なモデル部品と学習レシピを提供する物理AI基盤",
+      "url": "https://github.com/NVIDIA/physicsnemo"
+    },
+    "google-gemini/gemini-skills": {
+      "track": "watch",
+      "category": "Coding Agent / Skills",
+      "capability": "Gemini APIやSDKの実装知識をAgentに追加する",
+      "highlight": "公式のAPI利用指針をSkillとして提供し古いAPI知識を補う",
+      "url": "https://github.com/google-gemini/gemini-skills"
+    },
+    "sickn33/agentic-awesome-skills": {
+      "track": "watch",
+      "category": "Coding Agent / Skills",
+      "capability": "多数のAgent Skillsを検索して利用する",
+      "highlight": "AAS Coreによるローカルカタログ探索とAgent主体の選択・計画プレビュー",
+      "url": "https://github.com/sickn33/agentic-awesome-skills"
     }
   },
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-21",
   "tracks": {
     "watch": "最近の注目度・開発活発度・新規性を追跡するリポジトリ",
     "evergreen": "流行に左右されにくく長期的に参照価値が高い定番リポジトリ"
