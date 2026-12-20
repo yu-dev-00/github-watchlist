@@ -9,7 +9,7 @@
 - `evergreen`: 流行に左右されにくい長期参照用の定番
 - 同じRepoは重複登録せず、重要な変更がある場合のみ説明を更新
 
-最終更新日: 2026-12-14
+最終更新日: 2026-12-21
 
 ## Trending / Watch
 
@@ -137,6 +137,13 @@
 | **RinDig/icm-architect** | Coding Agent / Skills | 業務プロセスを階層フォルダとMarkdownで構成するAgent Skill | 実行順序・状態・コンテキスト範囲をファイル構造で表現し、専用オーケストレーションコードを減らす | https://github.com/RinDig/icm-architect |
 | **thesysdev/openui** | AI / Generative UI | LLMの出力を動的なフォームやグラフなどのUIとして逐次描画する | 専用のコンパクトな言語と複数フレームワーク向けレンダラーを提供 | https://github.com/thesysdev/openui |
 | **HKUDS/Game-Anything** | AI / Game Generation | 学習内容をインタラクティブなゲームへ変換する | 知識をゲームルールに組み込み、プレイとフィードバックを通じた学習を実現する設計 | https://github.com/HKUDS/Game-Anything |
+| **google/GNM** | Vision / 3D Human Model | 人体頭部の形状・表情・姿勢をパラメトリックに生成し単眼画像から推定する | 12月17日にGNM Prediction公開。合成データや顔形状推定に活用できる | https://github.com/google/GNM |
+| **Leonxlnx/cinetic** | Coding Agent / Motion Design | 製品紹介や解説動画をCoding Agentで制作する | v3 Studioは脚本・アニメーション・編集・書き出し確認を支援し編集可能なコードを残す | https://github.com/Leonxlnx/cinetic |
+| **HiveForensics-AI/knolo-core** | Agent / Knowledge / MCP | 知識を可搬ファイルにまとめAgent間で共有する | ダイジェスト固定と検索証跡による整合性検証。回答の真偽保証とは区別する | https://github.com/HiveForensics-AI/knolo-core |
+| **fastrepl/anarlog** | Local AI / Meeting Notes | 会議音声を文字起こししてローカルに議事録を保存する | 会議参加Bot不要で端末音声を利用。SQLite保存、Windows/Linuxはベータ | https://github.com/fastrepl/anarlog |
+| **NVIDIA/physicsnemo** | Physics AI / Scientific ML | 物理現象を学習するモデルをPyTorchで構築・訓練する | 再利用可能なモデル部品と学習レシピを提供する物理AI基盤 | https://github.com/NVIDIA/physicsnemo |
+| **google-gemini/gemini-skills** | Coding Agent / Skills | Gemini APIやSDKの実装知識をAgentに追加する | 公式のAPI利用指針をSkillとして提供し古いAPI知識を補う | https://github.com/google-gemini/gemini-skills |
+| **sickn33/agentic-awesome-skills** | Coding Agent / Skills | 多数のAgent Skillsを検索して利用する | AAS Coreによるローカルカタログ探索とAgent主体の選択・計画プレビュー | https://github.com/sickn33/agentic-awesome-skills |
 
 ## Evergreen
 
